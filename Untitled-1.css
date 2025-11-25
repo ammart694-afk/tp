@@ -1,0 +1,39 @@
+video{
+    width: 400px;
+    height: 400px;
+}
+img{
+    vertical-align:sup;
+}
+div{
+    width: 300PX;
+    height: 300PX;
+    animation-name: taher;
+     background-color: blue;
+    animation-duration: 5s;
+    border: 7px black solid;
+    border-radius: 50%;
+    box-shadow: 1px 2px 3px blue;
+    display: inline-block;
+    position:absolute;
+}
+@keyframes taher{ 
+    0%{ 
+        transform: scale(1,5);
+    }
+    50%{ 
+    
+    }
+    100%{ 
+        transform: rotate(30deg);
+    }
+}
+p{
+    font-style: italic;
+    text-transform: uppercase;
+    text-decoration: wavy underline blue;
+    overflow:scroll;
+}
+img{
+    clear: left;
+}
